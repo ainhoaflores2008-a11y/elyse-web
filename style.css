@@ -1,0 +1,276 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f5f1e9;
+    color: #222;
+}
+
+/* CABECERA */
+
+header {
+    background-color: #111;
+    color: #c9aa70;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 32px;
+    letter-spacing: 6px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #c9aa70;
+}
+
+/* PORTADA PRINCIPAL */
+
+.hero {
+    min-height: 600px;
+    background: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ),
+    url("imagenes/portada.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.subtitulo {
+    color: #d6b77d;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    line-height: 1.8;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* BOTÓN */
+
+.boton {
+    display: inline-block;
+    background-color: #c9aa70;
+    color: #111;
+    padding: 15px 30px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 12px;
+    transition: background 0.3s;
+}
+
+.boton:hover {
+    background-color: #e4d1aa;
+}
+
+/* NUESTRA HISTORIA */
+
+.historia {
+    padding: 100px 15%;
+    text-align: center;
+}
+
+.historia h2,
+.coleccion h2,
+.campana h2 {
+    font-size: 30px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.historia p {
+    font-size: 17px;
+    line-height: 2;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* COLECCIÓN */
+
+.coleccion {
+    background-color: #e9e1d3;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.descripcion {
+    margin-bottom: 45px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.producto {
+    background-color: #f8f6f1;
+    padding: 15px;
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+.producto img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.producto h3 {
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin: 20px 0 10px;
+}
+
+.producto p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* CAMPAÑA PUBLICITARIA */
+
+.campana {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.campana p {
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+.video {
+    max-width: 800px;
+    margin: auto;
+}
+
+.video video {
+    width: 100%;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+footer h2 {
+    color: #c9aa70;
+    letter-spacing: 7px;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .historia {
+        padding: 60px 8%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .productos {
+        grid-template-columns: 1fr;
+    }
+
+}
+.audio {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f5f0e8;
+    color: #1a1a1a;
+}
+
+.audio h2 {
+    color: #b08d57;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.audio p {
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.audio audio {
+    width: 80%;
+    max-width: 450px;
+}
